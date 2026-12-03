@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Υπολογιστής Κόστους Καυσίμου</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">ΜΙΚΡΟ ΠΡΟΣΩΠΙΚΟ PROJECT</p>
+      <h1>Υπολογιστής Κόστους Καυσίμου</h1>
+      <p class="intro">Υπολόγισε πόσο καύσιμο και πόσα χρήματα χρειάζεσαι για τη διαδρομή σου.</p>
+    </header>
+
+    <section class="calculator">
+      <div class="field">
+        <label for="distance">Απόσταση διαδρομής (χλμ.)</label>
+        <input id="distance" type="number" min="0" step="any" placeholder="π.χ. 120">
+      </div>
+      <div class="field">
+        <label for="consumption">Κατανάλωση (λίτρα / 100 χλμ.)</label>
+        <input id="consumption" type="number" min="0" step="any" placeholder="π.χ. 6.5">
+      </div>
+      <div class="field">
+        <label for="price">Τιμή καυσίμου (€/λίτρο)</label>
+        <input id="price" type="number" min="0" step="any" placeholder="π.χ. 1.85">
+      </div>
+      <button id="calculate-button" type="button">Υπολογισμός κόστους</button>
+      <p id="result" class="result" aria-live="polite">Συμπλήρωσε τα στοιχεία για να υπολογίσεις το κόστος.</p>
+    </section>
+    <footer>Το αποτέλεσμα είναι ενδεικτικό και βασίζεται στις τιμές που εισάγεις.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
