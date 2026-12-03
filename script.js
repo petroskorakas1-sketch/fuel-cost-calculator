@@ -8,6 +8,18 @@ function calculateCost() {
   const price = Number(document.getElementById("price").value);
   const result = document.getElementById("result");
 
+  if (
+    distance <= 0 ||
+    consumption <= 0 ||
+    price <= 0 ||
+    document.getElementById("distance").value === "" ||
+    document.getElementById("consumption").value === "" ||
+    document.getElementById("price").value === ""
+  ) {
+    result.textContent = "Παρακαλώ συμπλήρωσε σωστά όλα τα πεδία με θετικές τιμές.";
+    return;
+  }
+
   const litersNeeded = (distance / 100) * consumption;
   const totalCost = litersNeeded * price;
 
